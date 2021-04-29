@@ -28,11 +28,12 @@ Camada responsável pela persistência de dados do sistema. O módulo que a comp
 
 #
 
-<h1 align="center">
+<div align="center">
+<h1 align="row">
  <img  src="https://i.imgur.com/K61zOEB.png" width="600" height="200"/>
  <img  src=https://i.imgur.com/0iyIMwL.png" width="300" height="200"/>
 </h1>
-
+</div>
 
 
 # Diagrama de implantação
