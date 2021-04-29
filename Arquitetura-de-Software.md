@@ -18,7 +18,7 @@ Esta camada possui o módulo do aplicativo mobile, que fará a comunicação com
 
 ### Camada de Negócio
 
-<p align="justify"
+<p align="justify">
 O módulo que compõe esta camada é a API Rest. Ela é responsável pela integração das regras de negócio do sistema. A tecnologia usada para o desenvolvimento será o framework de JavaScript, NodeJS. A comunicação será feita por meio de requisições HTTP pelo envio de arquivos de texto JSON, JavaScript Object Notation, por se adequar melhor ao framework e ser de fácil envio e baixo custo. A API será hospedada no servidor da Heroku em sua versão gratuita.
 </p>
 
