@@ -26,8 +26,6 @@ Camada responsável pela persistência de dados do sistema. O módulo que a comp
  <img  src=https://i.imgur.com/0iyIMwL.png" width="300" height="200"/>
 </h1>
 
-# Detalhamento dos Módulos
-
 # Diagrama de implantação
 
 <h1 align="center">
