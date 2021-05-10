@@ -1,5 +1,5 @@
 # Introdução
-Seja muito bem vindo ao tutorial de como começar um projeto**Node.js**🚀 
+Seja muito bem vindo ao tutorial de como começar um projeto com **Node.js**🚀 
 
 Para começar vamos começar configurando nosso ambiente de desenvolvimento, com algumas ferramentas fundamentais para desenvolver nossa aplicação backend.
 
