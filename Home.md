@@ -3,11 +3,11 @@ O projeto é conduzido pela equipe 3, com os membros Arthur Basílio, Gisele Rib
  
 # Documentação
  
-Especificação de Requisitos do projeto: [e-motion_ERSw_2.0](https://docs.google.com/document/d/1EXNMsehu0-_h018t_Yi1yyctCZockFQCaQ-K8Q0SmxY/edit?usp=sharing)
+- Especificação de Requisitos do projeto: [e-motion_ERSw_2.0](https://docs.google.com/document/d/1EXNMsehu0-_h018t_Yi1yyctCZockFQCaQ-K8Q0SmxY/edit?usp=sharing)
+- [Product Backlog](https://docs.google.com/spreadsheets/d/1BmIxlGOqbnDkaLhhNSF4MaJtAPjoz2JjxpYCcOmL8O4/edit?usp=sharing)
  
-# Configuração de Ambiente
-O e-motion é um aplicativo desenvolvido para sistemas mobile sendo desenvolvido utilizando React Native, uma framework para desenvolvimento de aplicativos usando React JavaScript.<br>
-Guias de configuração de ambiente<br>
- 
-# Tutoriais
-...
+# Tutoriais 
+O e-motion é um aplicativo desenvolvido para sistemas mobile sendo desenvolvido utilizando **React Native**, um framework Javascript para desenvolvimento de aplicativos. E utiliza Node.JS para construir sua API REST.<br>
+
+- [Configuração do ambiente e projeto inicial com Node.JS](https://github.com/ES2-UFPI/e-motion/wiki/How-to-start-with-Node.JS) 
+
