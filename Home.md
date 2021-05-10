@@ -4,6 +4,7 @@ O projeto é conduzido pela equipe 3, com os membros Arthur Basílio, Gisele Rib
 # Documentação
  
 - Especificação de Requisitos do projeto: [e-motion_ERSw_2.0](https://docs.google.com/document/d/1EXNMsehu0-_h018t_Yi1yyctCZockFQCaQ-K8Q0SmxY/edit?usp=sharing)
+- [Arquitetura do software](https://github.com/ES2-UFPI/e-motion/wiki/Arquitetura-de-Software)
 - [Product Backlog](https://docs.google.com/spreadsheets/d/1BmIxlGOqbnDkaLhhNSF4MaJtAPjoz2JjxpYCcOmL8O4/edit?usp=sharing)
  
 # Tutoriais 
