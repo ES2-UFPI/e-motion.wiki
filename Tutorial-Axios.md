@@ -4,6 +4,8 @@ Seja muito bem vindo ao tutorial de utilização do **Axios**!
 
 Nesse tutorial serão abordados os passos para a integração da biblioteca *axios* a um projeto *React* já existente, além das práticas para a utilização desse recurso no estabelecimento de comunicações com uma [API Rest](https://developer.mozilla.org/pt-BR/docs/Glossary/REST).
 
+O vídeo referente a este tutorial está disponível [aqui](https://www.youtube.com/watch?v=lweYF53k0T4).
+
 # O que é o Axios?
 
 Muitos projetos na internet precisam interagir com uma *API Rest* em algum ponto em seu desenvolvimento. O Axios é um cliente *HTTP* baseado em [Promises](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Promise) para a realização de requisições assíncronas. Portanto, pode ser uma opção adotada para o estabelecimento dessa interação. 
@@ -24,7 +26,7 @@ Para adicionar o Axios ao projeto, abra seu terminal e acesse o diretório do pr
 
 `npm install axios`
 
-Depois disso, será necessário importar o Axios para dentro do arquivo no qual você deseja usá-lo. Um vídeo com essa configuração do ambiente e o desenvolvimento da aplicação que iremos abordar a seguir pode ser acessado [aqui](https://www.youtube.com/watch?v=lweYF53k0T4).
+Depois disso, será necessário importar o Axios para dentro do arquivo no qual você deseja usá-lo.
 
 # Estrutura adotada
 
