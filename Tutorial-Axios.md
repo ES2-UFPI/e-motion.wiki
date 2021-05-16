@@ -13,9 +13,9 @@ Muitos projetos na internet precisam interagir com uma *API Rest* em algum ponto
 ## ⚙️ Pré-requisitos
 
 
-Uma versão do **NodeJs** instalada em seu computador [(tutorial)](https://github.com/ES2-UFPI/e-motion/wiki/How-to-start-with-Node.JS).
+- Uma versão do **NodeJs** instalada em seu computador [(tutorial)](https://github.com/ES2-UFPI/e-motion/wiki/How-to-start-with-Node.JS).
 
-Um projeto **React** configurado [(tutorial)](https://github.com/ES2-UFPI/e-motion/wiki/How-to-start-with-Expo).
+- Um projeto **React** configurado [(tutorial)](https://github.com/ES2-UFPI/e-motion/wiki/How-to-start-with-Expo).
 
 
 ## 💻 Instalando dependências
