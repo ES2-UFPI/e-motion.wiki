@@ -29,13 +29,14 @@ O Expo Go permite que você abra aplicativos que estão sendo servidos por meio 
 **[Link do Expo Go na App Store](https://itunes.com/apps/exponent)**
 
 Uma vez que o Expo CLI e o Expo Go forem instalados, podemos criar nosso primeiro aplicativo.
-Criando nosso primeiro aplicativo
+
+# Criando nosso primeiro aplicativo
 
 Neste ponto, devemos ter o Expo CLI instalado em nossa máquina de desenvolvimento e o aplicativo Expo Go em um dispositivo ou emulador físico iOS ou Android.
 
-# Projeto Inicial
+## Projeto Inicial
 
-## Iniciando o projeto
+### Iniciando o projeto
 
 No terminal da sua máquina, execute o comando a seguir:
 
@@ -59,7 +60,7 @@ expo start
 
 Quando você executa o expo start (ou npm start), o Expo CLI inicia o Metro Bundler, que é um servidor HTTP que compila o código JavaScript de nosso aplicativo usando Babel e o serve ao aplicativo Expo. Ele também exibe Expo Dev Tools, uma interface gráfica para Expo CLI.
 
-## Abrindo o aplicativo no smartphone
+### Abrindo o aplicativo no smartphone
 
 No seu iPhone ou iPad, abra o aplicativo "Câmera" padrão da Apple e escaneie o código QR que você vê no terminal ou no Expo Dev Tools.
 
@@ -67,11 +68,11 @@ No seu dispositivo Android, pressione "Scan QR Code" na guia "Projects" do aplic
 
 Pronto! Agora qualquer mudança feita no código do seu aplicativo poderá ser visualizada quase em tempo real no seu dispositivo.
 
-# Desenvolvendo o Projeto
+## Desenvolvendo o Projeto
 
 Agora, vamos desenvolver um aplicativo mais funcional. Serão desenvolvidas duas telas: uma de login e outra de perfil de um usuário. Antes de iniciar o desenvolvimento, será preciso fazer a configuração de ambiente para uso da biblioteca React Navigation, necessária para a navegação entre as páginas de login e perfil.
 
-## Configuração de Ambiente para uso da React Navigation
+### Configuração de Ambiente para uso da React Navigation
 
 Instale o pacote react-navigation com o comando a seguir, via terminal:
 
