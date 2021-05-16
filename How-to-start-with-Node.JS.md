@@ -1,7 +1,45 @@
-# Introdução
-Seja muito bem vindo ao tutorial de como começar um projeto com **Node.js**🚀 
+### Seja muito bem vindo/a ao tutorial de como começar um projeto com **Node.js**🚀 
 
-Para começar vamos começar configurando nosso ambiente de desenvolvimento, com algumas ferramentas fundamentais para desenvolver nossa aplicação backend.
+O vídeo referente a este tutorial está disponível em: link
+
+### Súmario
+ - [O que é o Node](##o-que-e-node)
+ - [Preparando o ambiente](#preparando-o-ambiente)
+ - [Lets code](#lets-code-💻)
+    - [Introdução]() 
+      - Por que usar typescript ?
+      - Configurações Inicias
+    - [Server e Rotas]() 
+      - Express
+      - HTTP
+    - [Banco de dados e  ORM]()
+      - Migrations
+      - Entidades
+      - Services e Controllers
+    - [Considerações Finais]()
+      - "Testes"
+      - Sugestões de melhoria
+
+
+<br>
+
+## O que é o Node
+
+O Node.js pode ser definido como um ambiente de execução Javascript server-side.
+
+Isso significa que com o Node.js é possível criar aplicações Javascript para rodar como uma aplicação standalone em uma máquina, não dependendo de um browser para a execução, como estamos acostumados.
+
+A principal característica que diferencia o Node.JS de outras tecnologias, como PHP, Java, C#, é o fato de sua execução ser single-thread. Ou seja, apenas uma thread é responsável por executar o código Javascript da aplicação, enquanto que nas outras linguagens a execução é multi-thread.Em um servidor web utilizando linguagens tradicionais, para cada requisição recebida é criada uma nova thread para tratá-la. A cada requisição, serão demandados recursos computacionais (memória RAM, por exemplo) para a criação dessa nova thread. Uma vez que esses recursos são limitados, as threads não serão criadas infinitamente, e quando esse limite for atingido, as novas requisições terão que esperar a liberação desses recursos alocados para serem tratadas.
+
+A figura abaixo representa esse cenário em um servidor tradicional:
+
+![image](https://docs.oracle.com/cd/A87860_01/doc/network.817/a76933/mtsa.gif)
+
+No modelo Node.js, apenas uma thread é responsável por tratar as requisições. Essa thread é chamada de Event Loop, e leva esse nome pois cada requisição é tratada como um evento. O Event Loop fica em execução esperando novos eventos para tratar, e para cada requisição, um novo evento é criado.
+
+Apesar de ser single-threaded, é possível tratar requisições concorrentes em um servidor Node.js. Enquanto o servidor tradicional utiliza o sistema multi-thread para tratar requisições concorrentes, o Node.js consegue o mesmo efeito através de chamadas de E/S (entrada e saída) não-bloqueantes. Isso significa que as operações de entrada e saída (ex: acesso a banco de dados e leitura de arquivos do sistema) são assíncronas e não bloqueiam a thread. Diferentemente dos servidores tradicionais, a thread não fica esperando que essas operações sejam concluídas para continuar sua execução.
+
+![image](https://www.luiztools.com.br/wp-content/uploads/2017/04/nodejs.jpg)
 
 ## Preparando o ambiente
 
@@ -238,9 +276,21 @@ Caso retorne a versão do Yarn (acima de 1.0, abaixo de 2.0), a instalação oco
 
 Para instalar o editor de texto Visual Studio Code em qualquer um dos 3 sistemas operacionais, basta [acessar o site](https://code.visualstudio.com/), baixar e rodar o executável.
 
+### Insomnia
+
+Para instalar a plataforma de realizar requisições Insomnia em qualquer um dos 3 sistemas operacionais, basta [acessar o site](https://insomnia.rest/download), baixar e rodar o executável.
+
+<br>
+
 ## Lets code 💻
 
-Com as ferramentas instaladas, vamos para o nossa aplicação. Vamos utilizar algumas tecnologia que estão em alta no memomento como typeScript, GraphQl e ORM para contruir uma aplicação que realiza o cadastro de usuários e login, ou seja verifica se as credenciais passadas são válidas.
+Com as ferramentas instaladas, vamos para o nossa aplicação. Vamos utilizar algumas tecnologia que estão em alta no memomento como typeScript e ORM para contruir uma aplicação que realiza o cadastro de usuários e login, ou seja verifica se as credenciais passadas são válidas.
+
+### Por que usar o Typescript?
+
+TypeScript é um superset de JavaScript para desenvolvimento de aplicações escaláveis. Conforme o código JavaScript cresce, ele fica mais confuso, tornando cada vez mais difícil manter e reutilizar o código. JavaScript falha em abraçar a verificação de tipo forte e verificações de erro em tempo de compilação e TypeScript foi apresentado para preencher essa lacuna. (Extensão .ts)
+
+### Criação da configuração básica TypeScript 
 
 Crie uma pasta para aplicação, e abra o terminal nela. Para iniciar o projeto Node utilize o seguinte comando:
 
@@ -248,3 +298,415 @@ Crie uma pasta para aplicação, e abra o terminal nela. Para iniciar o projeto 
  yarn init -y
 ```
 
+Instale o Typescript. Como o node não entende a sintaxe do typescript vamos precisar da lib **ts-node-dev** para "traduzir" nosso código no formato que node entende. O -D serve para instalar como dependência de desenvolvimento. 
+
+```bash
+ yarn add typescript ts-node-dev -D
+
+```
+
+Use o comando a baixo para criar o arquivo de configuração do typescript
+```bash
+  tsc --init
+
+```
+
+Após gerar o tsconfig.json, faça essas alterações abaixo:
+ ```json
+  {
+    "strict":false, // Para remover algumas verificaçõs adicionais no desenvolvimento
+  }
+
+```
+
+A última etapa é ajustar os scripts no package.json conforme abaixo:
+
+```json
+ "scripts": {
+    "dev": "ts-node-dev -r tsconfig-paths/register --respawn --transpile-only --ignore-watch node_modules --no-notify src/server.ts",
+  },
+```
+
+Com isso, você deve ser capaz de digitar yarn dev terminal para ver o nosso console.log. O ts-node-dev também deve recompilar se você alterar o código no server.tsarquivo. 
+
+### Configurando Express
+
+Instalando as dependências:
+
+```bash
+ yarn add  express
+
+ yarn add @types/node @types/express  -D
+```
+
+
+### Criando o Server 
+
+Altere o conteúdo do server.ts para este abaixo e execute `yarn dev` para iniciar o seu servidor.
+
+```js 
+import express from 'express';
+
+const app = express(); 
+
+app.listen(3333,()=>console.log("Server Started!"));
+```
+
+### HTTP
+Para nos comunicarmos com nossa API vamos utilizar o protocolo http. Ele estabelece alguns métodos e parâmetros:
+
+#### ✅ Métodos
+
+- GET = Buscas
+- POST = Criação
+- PUT = Alteração
+- DELETE = Deletar
+- PATCH = Alterar uma informação específica
+
+<br>
+
+#### ✅ Parâmetros
+
+- Query Params (GET)
+  - Recebe os dados da requisição como parâmetro na URL. Pode conter um ou mais parâmetros:
+  - Exemplos:
+    - http://minhaapi.com/banks?name=nubank
+    - http://minhaapi.com/movies?name=transformers&actors=megan,peter
+
+- Route Params (GET,PUT,DELETE)
+  - Recebe os dados da requisição na rota. Melhor maneira para buscar algo específico, deletar ou atualizar usando o identificador único, por exemplo.
+  - Exemplos:
+    - GET: https://api.github.com/users/samuelssan28
+    - PUT: https://api.github.com/users/samuelssan28
+    - DELETE: https://api.github.com/users/380327
+
+- Body Params (POST e PUT)
+  - Recebe os dados da requisição no corpo da requisição, em um objeto em JSON. Sempre utilizando no método POST da requisição.
+  ```json 
+    { 
+      "name": "Samuel", "age": 18, "email": "samuel@email.com"
+    }
+  ```
+
+### Rotas
+
+Vamos criar a nossa primera rota.
+
+```js 
+app.get("/",(request,response) => {
+  //Response é o que vamos retornar para o usuário
+  response.send("Hello World")
+});
+
+```
+
+Uma outra possibilidade seria retornar um JSON.
+
+```js 
+app.get("/json",(request,response) => {
+  //Response é o que vamos retornar para o usuário
+  response.json({
+    
+    message:"Hello World"
+  })
+});
+```
+
+Se você for no seu navegador e pesquisar por localhost:3333/ ou localhost:3333/json poderá ver a mensagem Hello world. 
+
+
+### Banco de Dados e ORM
+
+Por questoões de simplicidade de instalação, neste tutorial vamos utilizar o banco relacional **SQLite**. Além dele utilizaremos o framwork [**TypeORM**]() que facilita o trabalho com o banco e não se prende a um banco especifico. Caso você queira utilizar um MySQL ou Postgree é bem simples fazer essa alteração somente nas configuações do framework. Ou seja. não é necessário fazer alterações na implementação de inserts,selects e etc.
+
+Para iniciarmos temos instalar as seguintes dependencias:
+
+```bash
+  yarn add typeorm reflect-metadata sqlite3
+```
+
+Crie na raiz do seu projeto o arquivo ormconfig.json. Este é o arquivo de configuração do TypeORM. O campo type é qual o banco você vai utilizar, no nosso caso o Sqlite, o campo database onde o arquivo sqlite será armazenado. As migrations são registros que devemos fazer para manter a integridade do arquivo principalmente quando estivermos trabalhando em equipe. E as entidades são a representação das tabelas do banco em objetos.
+
+```json
+ {
+    "type":"sqlite",
+    "database":"./src/database/database.sqlite",
+    "migrations":["./src/database/migrations/**.ts"],
+    "cli":{
+        "migrationsDir":"./src/database/migrations"
+    },
+    "entities":["./src/entities/**.ts"]
+}
+```
+
+Agora vamos deixar o nosso repositório de acordo com o ormconfig. Dentro da pasta src crie a pasta database e entities. Dentro da pasta database crie a pasta das migrations e o arquivo index.ts. Dentro index vamos criar a conexão com o banco dessa forma:
+
+```ts
+  // src/database/index.ts
+
+  import {createConnection} from 'typeorm'
+
+  createConnection()
+```
+
+E importar essa conexão no server.ts. A importação é feita nesse formato pois queremos que a conexão seja criada assim que o servidor for iniciado.
+
+```ts
+  // src/server.ts
+  ...
+  import './database'
+```
+
+
+#### Migrations
+
+É uma forma de versionar o schema de sua aplicação. Migrations trabalha na manipulação da base de dados: criando, alterando ou removendo. Uma forma de controlar as alterações do seu banco juntamente com o versionamento de sua aplicação e compartilhar-la.
+
+Para criar uma migration, primeiro vamos criar um novo script no package.json
+
+```json
+  "scripts": {
+    "typeorm": "ts-node-dev node_modules/typeorm/cli.js",
+  },
+```
+
+Com isso feito podemos criar de fato a migration com o seguinte comando
+
+```bash
+  yarn typeorm migration:create -n NomeDaMigration
+```
+
+No nosso caso vamos criar a tabela do usuário, então: 
+
+```bash
+  yarn typeorm migration:create -n CreateUser
+```
+
+Se você olhar na pasta das migrations já foi criado um arquivo com esse formato:
+
+```ts
+  import {MigrationInterface, QueryRunner} from "typeorm";
+
+  export class CreateSettings1619708107361 implements MigrationInterface {
+
+    public async up(queryRunner: QueryRunner): Promise<void> {
+        
+    }
+
+    public async down(queryRunner: QueryRunner): Promise<void> {
+        
+    }
+
+}
+```
+
+O método up() deve conter o que vai executado no banco, já o down() o que deve acontecer caso o up() dê errado.
+
+O nosso usuário vai conter um nome(string), email(string) e uma senha(string). Dessa forma conteúdo final da migration deve ficar dessa forma:
+
+```ts
+  import {MigrationInterface, QueryRunner} from "typeorm";
+
+  export class CreateSettings1619708107361 implements MigrationInterface {
+
+    public async up(queryRunner: QueryRunner): Promise<void> {
+        await queryRunner.createTable(
+            new Table({
+                    name:"users",
+                    columns:[
+                        {
+                            name:"id",
+                            type:"INTEGER",
+                            isPrimary:true,
+                            generationStrateg y:"increment",
+                            isGenerated:true
+
+                        },
+                        {
+                            name:"name",
+                            type:"varchar"
+                            
+                        },
+                        {
+                            name:"email",
+                            type:"varchar"
+                            
+                        },
+                    
+                        {
+                            name:"password",
+                            type:"varchar"           
+                        }
+                    ]
+            })
+        )
+    }
+
+    public async down(queryRunner: QueryRunner): Promise<void> {
+        await queryRunner.dropTable("users")
+    }
+
+}
+```
+
+Para vermos de fato a criação da tabela devemos usar o comando: 
+
+```bash
+  yarn typeorm migration:run
+```
+
+#### Entities
+
+É a representação das nossas tabelas do banco em objetos. Dessa forma, devemos criar a pasta entities, cmo definimos no ormconfig.json, dentro da pasta src.
+Crie dentra dela o arquivo User.ts. Como ela é uma representação da nossa tabela usuário deve conter os mesmo atributos que definimos na migration.
+
+```ts
+  import {Entity, Column, CreateDateColumn, PrimaryGeneratedColumn,} from 'typeorm';
+
+  @Entity("users") //nome da tabela
+  class User {
+
+      @PrimaryGeneratedColumn("increment")
+      id:number;
+
+      @Column()
+      email:string;
+
+      @Column()
+      password:string;
+
+      @Column()
+      name:string;
+      
+  } 
+
+export {User}
+```
+
+Isso vai gerar alguns erros. Para resolver precisamos habilitar algumas opções no tsconfig.json que está na raiz do nosso projeto.
+
+ ```json
+  {
+     /* Experimental Options */
+     "experimentalDecorators": true,              /* Enables experimental support for ES7 decorators. */
+     "emitDecoratorMetadata": true               /* Enables experimental support for emitting type metadata for decorators. */
+  }
+```
+
+#### Services
+
+É a representação das nossas interações com o banco para cada entidade. Ou seja, onde vamos implementar inserts, selects e etc. No nosso exemplo vamo cria o método create 
+para criar um usuário e readOne para verificar se um usuário existe.
+
+```ts
+  import {  getRepository, Repository } from 'typeorm';
+  import { User } from '../entities/User';
+
+
+  class UsersService{
+    private usersRepository:Repository<User>;
+
+    constructor(){
+        this.usersRepository = getRepository(User);
+    }
+    
+    async create(email:string , password:string){
+
+        const user = await this.usersRepository.create({email,password})
+
+        await this.usersRepository.save(user)
+
+        return user.id
+    }
+
+    async login(email:string , password:string){
+
+        const user = await this.usersRepository.findOneOrFail({where:{email}});
+
+        if(!(user.password === password)){
+            throw new Error("Usuário ou senha incorretos!")
+        }
+
+        return { auth:true }
+    }     
+}
+
+export {UsersService}
+```
+
+#### Controllers
+
+É a representação das requisições que serão feitas para a API. E também para não poluir o server.ts.
+
+```ts
+  import {Request,Response} from 'express'
+  import { UsersService } from '../services/UsersService';
+
+
+  class UsersController{
+      
+      async create(request:Request,response:Response):Promise<Response>{
+          try {
+              const { password,username } = request.params;
+
+              const UsersService = new UsersService();
+
+              const user = await UsersService.create(username,password)
+
+              return response.json({ message: 'User successfully created !',user})
+
+          } catch (error) {
+              return response.status(400).json({ error })
+          }
+
+      }
+
+      async login(request:Request,response:Response):Promise<Response>{
+          try {
+              const { password,username } = request.body;
+
+              const UsersService = new UsersService();
+
+              const auth = await UsersService.login(username,password);
+
+              return response.json(auth)
+
+          } catch (error) {
+              console.log("rro: ",error)
+              return response.status(400).json({ error })
+          }
+
+      }
+      
+  }
+
+  export {UsersController}
+```
+
+Agora no server.ts vamos chamar os controllers e criar as rotas para o usuário. O seu arquive server.ts de ficar dessa forma: 
+
+```js 
+// src/server.ts
+
+import express from 'express';
+import { UsersController } from '../Controllers/UsersService';
+
+const app = express();
+
+const userController = new UsersController()
+
+app.get("/users/:email/:password",userController.login);
+
+app.post("/users",userController.create);
+
+app.listen(3333,()=>console.log("Server Started!"));
+
+```
+
+## 🙌 Considerações Finais
+
+Concluímos nosso tutorial de Node.JS com Typescript e ORM, espero que tenha contrinuído a jua jornada em busca de conhecimento. Como a ideia é ser uma aplicação bem simples, ela tem muitos pontos para melhorar, alguns deles que você pode aproveitar e implementar são:
+
+  - As senhas altualmente estão sendo salvas da forma que são enviadas na requisição, uma boa prática é sempre criptografar antes de salvar. A biblioteca [CryptoJS](https://www.npmjs.com/package/crypto-js) tem vários algoritmos que você pode utilizar para criptografar a senha.
+
+  - Simplificar ainda mais o arquivo server.ts e criar um arquivo só para as rotas da sua APi utilizando o Router do express.
