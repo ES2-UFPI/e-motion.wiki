@@ -13,5 +13,5 @@ O e-motion é um aplicativo desenvolvido para sistemas mobile sendo desenvolvido
 - [Configuração do ambiente e projeto inicial com Expo](https://github.com/ES2-UFPI/e-motion/wiki/How-to-start-with-Expo)
 - [Configuração do ambiente e projeto inicial com Node.JS](https://github.com/ES2-UFPI/e-motion/wiki/How-to-start-with-Node.JS) 
 - [Persistência no servidor com Axios](https://github.com/ES2-UFPI/e-motion/wiki/Tutorial-Axios) 
-- [Persistência local de dados com Redux e Redux Persist](https://github.com/ES2-UFPI/e-motion/wiki/Tutorial-React-Native-&-Redux-Persist)
+- [Persistência local com Redux e Redux Persist](https://github.com/ES2-UFPI/e-motion/wiki/Tutorial-React-Native-&-Redux-Persist)
 
