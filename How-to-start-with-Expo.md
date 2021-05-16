@@ -2,6 +2,8 @@
 
 Seja muito bem vindo ao tutorial de como começar um projeto com Expo!
 
+O vídeo referente a este tutorial está disponível neste **[link](https://youtu.be/PjTulYCxfDQ)**.
+
 Expo é uma estrutura e uma plataforma para aplicações React universais. É um conjunto de ferramentas e serviços criados em torno de plataformas React Native e nativas que ajudam a desenvolver, construir, implantar e iterar rapidamente em aplicativos iOS, Android e web a partir da mesma base de código JavaScript / TypeScript.
 
 Para começar, vamos configurar nosso ambiente de desenvolvimento com algumas ferramentas fundamentais para nossa aplicação front-end.
@@ -92,4 +94,4 @@ Instale a dependência react-native-safe-area-context:
 expo install react-native-safe-area-context
 ```
 
-Pronto! Agora o ambiente está pronto para o desenvolvimento da aplicação. Um vídeo com a configuração do ambiente e o desenvolvimento da aplicação pode ser acessado **[aqui](https://youtu.be/PjTulYCxfDQ)**.
+Pronto! Agora o ambiente está pronto para o desenvolvimento da aplicação. Um vídeo com a configuração do ambiente e o desenvolvimento da aplicação pode ser acessado no início da página.
