@@ -82,7 +82,9 @@ npm install @react-navigation/native
 
 Instale as dependências:
 
+```bash
 npm install react-native-reanimated react-native-gesture-handler react-native-screens  @react-native-community/masked-view @react-navigation/stack
+```
 
 Instale a dependência react-native-safe-area-context:
 
