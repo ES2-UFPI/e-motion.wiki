@@ -1,22 +1,22 @@
 ### Seja muito bem vindo/a ao tutorial de como começar um projeto com **Node.js**🚀 
 
-O vídeo referente a este tutorial está disponível em: link
+O vídeo referente a este tutorial está disponível neste [link]().
 
 ### Súmario
  - [O que é o Node](##o-que-e-node)
  - [Preparando o ambiente](#preparando-o-ambiente)
  - [Lets code](#lets-code-💻)
-    - [Introdução]() 
+    - [Introdução](#lets-code-💻) 
       - Por que usar typescript ?
       - Configurações Inicias
-    - [Server e Rotas]() 
+    - [Server e Rotas](#configurando-express) 
       - Express
       - HTTP
-    - [Banco de dados e  ORM]()
+    - [Banco de dados e  ORM](#banco-de-dados-e-orm)
       - Migrations
       - Entidades
       - Services e Controllers
-    - [Considerações Finais]()
+    - [Considerações Finais](#🙌-considerações-finais)
       - "Testes"
       - Sugestões de melhoria
 
@@ -47,7 +47,8 @@ Teremos três etapas principais nesta seção:
 
 - Node + NPM;
 - Yarn;
-- Visual Studio Code e configurações.
+- Visual Studio Code.
+- Insomnia
 
 ### Node e NPM
 
@@ -710,3 +711,4 @@ Concluímos nosso tutorial de Node.JS com Typescript e ORM, espero que tenha con
   - As senhas altualmente estão sendo salvas da forma que são enviadas na requisição, uma boa prática é sempre criptografar antes de salvar. A biblioteca [CryptoJS](https://www.npmjs.com/package/crypto-js) tem vários algoritmos que você pode utilizar para criptografar a senha.
 
   - Simplificar ainda mais o arquivo server.ts e criar um arquivo só para as rotas da sua APi utilizando o Router do express.
+  
