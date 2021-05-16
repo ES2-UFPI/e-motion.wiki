@@ -11,4 +11,6 @@ O projeto é conduzido pela equipe 3, com os membros Arthur Basílio, Gisele Rib
 O e-motion é um aplicativo desenvolvido para sistemas mobile sendo desenvolvido utilizando **React Native**, um framework Javascript para desenvolvimento de aplicativos. E utiliza Node.JS para construir sua API REST.<br>
 
 - [Configuração do ambiente e projeto inicial com Node.JS](https://github.com/ES2-UFPI/e-motion/wiki/How-to-start-with-Node.JS) 
+- [Configuração do ambiente e projeto inicial com Expo](https://github.com/ES2-UFPI/e-motion/wiki/How-to-start-with-Expo) 
+
 
