@@ -18,7 +18,7 @@ No terminal da sua máquina, execute o comando a seguir:
 npm install --global expo-cli
 ```
 
-Caso não tenha familiaridade com a ferramenta NPM, consulte o tutorial sobre Node.js aqui.
+Caso não tenha familiaridade com a ferramenta NPM, consulte o tutorial sobre Node.js **[aqui](https://github.com/ES2-UFPI/e-motion/wiki/How-to-start-with-Node.JS)**.
 
 ## Aplicativo Expo Go para iOS e Android
 
