@@ -1,4 +1,3 @@
-# Tutorial React Native & Redux Persist
 
 O vídeo referente a este tutorial está disponível em: [link]()
 
