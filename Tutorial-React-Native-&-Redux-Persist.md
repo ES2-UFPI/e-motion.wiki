@@ -1,5 +1,5 @@
 
-O vídeo referente a este tutorial está disponível em: [link](https://drive.google.com/file/d/1cjmzuaXVEvWB_uWj2iIc-J-oTokyujpd/view?usp=sharing)
+O vídeo referente a este tutorial está disponível em: [link](https://youtu.be/XfTYFF3XXgU)
 
 Neste tutorial, serão abordados todos os passos para a criação de aplicativos híbridos utilizando o framework, do Facebook, React Native e como promover o gerenciamento e persistência local de estados desses aplicativos por meio do uso das bibliotecas redux, react-redux e redux-persist.
 
