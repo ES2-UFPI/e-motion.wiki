@@ -1,0 +1,36 @@
+## Histórico de revisões deste documento
+
+| Data       | Versão | Descrição              | Ator          |
+|------------|--------|------------------------|---------------|
+| 16/05/2021 | 0.1    | Sprint 1: Planejamento | Samuel Santos |
+
+
+### 1° Iteração
+
+#### Informações da Sprint
+
+| Descrição       | Valor         |
+|-----------------|---------------|
+| Data de Início  | 17/05/2021    |
+| Data de Término | 31/05/2021    |
+| Total de Pontos | 56            |
+| Duração         | 14 dias       |
+| Líder           | Samuel Santos |
+
+#### História Planejada do Sprint
+
+| ATIVIDADE                                           | DESCRIÇÃO                                                                                                                                                                                                                                                                                      | STORY POINTS | ISSUES | RESPONSÁVEL |
+|-----------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------|--------|-------------|
+| DESENVOLVER A ESTRUTURA INICIAL DO BACKEND          | Realizar as configurações iniciais do backend                                                                                                                                                                                                                                                  | 3            |        | Samuel      |
+| DESENVOLVER ESTRUTURA INICIAL DO APLICATIVO         | Realizar as configurações iniciais do expo e react native                                                                                                                                                                                                                                      | 3            |        | Danillo     |
+| DESENVOLVER ESTRUTURA INICIAL DO APLICATIVO         | Instalar e configurar o redux                                                                                                                                                                                                                                                                  | 3            |        | Gisele      |
+| DESENVOLVER INTEGRAÇÃO DO APLICATIVO COM O SERVIDOR | Instalar e e configurar o axios.                                                                                                                                                                                                                                                               | 5            |        | Arthur      |
+| DESENVOLVER DIAGRAMA ENTIDADE-RELACIONAMENTO        | Desenvolver um diagrama que especifique como as partes que compõem a aplicação (Profissional, Paciente, Emoção etc.) estão interligadas, apontando os atributos de cada parte e a natureza de suas ligações, de forma a desenvolver um banco de dados que atenda às necessidades da aplicação. | 3            |        | Samuel      |
+| TELAS DE REGISTRO DE REAÇÕES EMOCIONAIS             | Desenvolver os protótipos iniciais das telas de registro de reações emocionais no Figma                                                                                                                                                                                                        | 8            |        | Gisele      |
+| TELAS DE DETALHES DO PACIENTE                       | Desenvolver os protótipos iniciais da tela de dados do paciente de de listagem de seus registros feitos utilizando o Figma                                                                                                                                                                     | 5            |        | Samuel      |
+| TELAS DE DETALHES DO PROFISSIONAL                   | Desenvolver o protótipo inicial da tela de perfil do profissional utilizando o Figma                                                                                                                                                                                                           | 5            |        | Danillo     |
+| TELAS DE ACOMPANHAMENTO                             | Desenvolver o protótipo inicial das telas de listagem de pacientes de um profissional e de listagem de regsitros emocionais de cada paciente utilizando o Figma                                                                                                                                | 8            |        | Arthur      |
+| REGISTRO DE REAÇÕES EMOCIONAIS                      | Eu como paciente gostaria de informar minha reação emocional no aplicativo e salva-las.                                                                                                                                                                                                        | 5            |        | Gisele      |
+| MODELAGEM DOS DADOS DA REAÇÃO EMOCIONAL             | Análisar o material da psicóloga e modelar os campos da reação emocional                                                                                                                                                                                                                       | 8            |        | Arthur      |
+
+
