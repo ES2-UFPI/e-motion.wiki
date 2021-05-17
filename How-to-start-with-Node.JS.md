@@ -1,6 +1,6 @@
 ### Seja muito bem vindo/a ao tutorial de como começar um projeto com **Node.js**🚀 
 
-O vídeo referente a este tutorial está disponível neste [link]().
+O vídeo referente a este tutorial está disponível neste [link](https://youtu.be/z-dmjdlpgNE).
 
 ### Súmario
  - [O que é o Node](##o-que-e-node)
