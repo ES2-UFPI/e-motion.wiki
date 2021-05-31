@@ -42,3 +42,41 @@
 | Gisele Ribeiro | Executou com êxito as atividades propostas. | 1.0       |
 | Lucas Danillo  | Executou com êxito as atividades propostas. | 1.0       |
 | Samuel Santos  | Executou com êxito as atividades propostas. | 1.0       |
+
+
+### Sprint Review
+
+#### Planejado
+ - Desenvolver a estrutura inicial do backend: Realizar as configurações iniciais do backend
+ - Desenvolver estrutura inicial do aplicativo: Realizar as configurações iniciais do expo e react native
+ - Desenvolver estrutura inicial do Redux: Instalar e configurar o redux
+ - Desenvolver integração do aplicativo com o servidor: Instalar e configurar o axios.
+ - Desenvolver diagrama entidade-relacionamento: Desenvolver um diagrama que especifique como as partes que compõem a aplicação (Profissional, Paciente, Emoção etc.) estão interligadas, apontando os atributos de cada parte e a natureza de suas ligações, de forma a desenvolver um banco de dados que atenda às necessidades da aplicação.
+
+ - Telas de registro de reações emocionais: Desenvolver os protótipos iniciais das telas de registro de reações emocionais no Figma
+
+ - Telas de detalhes do paciente: Desenvolver os protótipos iniciais da tela de dados do paciente de de listagem de seus registros feitos utilizando o Figma
+
+ - Telas de detalhes do profissional: Desenvolver o protótipo inicial da tela de perfil do profissional utilizando o Figma
+
+ - Telas de acompanhamento: Desenvolver o protótipo inicial das telas de listagem de pacientes de um profissional e de listagem de registros emocionais de cada paciente utilizando o Figma
+
+ - Registro de reações emocionais: Eu como paciente gostaria de informar minha reação emocional no aplicativo e salvá-las.
+
+ - Modelagem dos dados da reação emocional: Analisar o material da psicóloga e modelar os campos da reação emocional
+
+#### Implementado
+ - Somente a atividade “registro de reações emocionais” não foi finalizada.
+
+### Sprint Retrospective 
+
+#### Problemas
+ - A organização do Sprint Backlog foi realizada de maneira equivocada. Por isso, a divisão de determinadas atividades em issues foi feita de forma desequilibrada. 
+ - Por consequência da maneira como o Sprint Backlog foi organizado, alguns desenvolvedores ficaram sobrecarregados com algumas atividades.
+ - Algumas issues foram definidas durante o desenvolvimento da sprint, o que pode trazer problemas de planejamento no futuro.
+
+#### Ações
+ - Atualizar o Backlog com os novos casos de uso que foram surgindo durante o desenvolvimento da Sprint.
+ - Segmentar melhor as atividades a serem realizadas ao longo da Sprint.
+ - Analisar melhor a distribuição de story points durante o planning poker. 
+
