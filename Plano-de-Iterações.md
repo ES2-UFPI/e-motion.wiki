@@ -47,12 +47,6 @@
 ### Sprint Review
 
 #### Planejado
- - Desenvolver a estrutura inicial do backend: Realizar as configurações iniciais do backend
- - Desenvolver estrutura inicial do aplicativo: Realizar as configurações iniciais do expo e react native
- - Desenvolver estrutura inicial do Redux: Instalar e configurar o redux
- - Desenvolver integração do aplicativo com o servidor: Instalar e configurar o axios.
- - Desenvolver diagrama entidade-relacionamento: Desenvolver um diagrama que especifique como as partes que compõem a aplicação (Profissional, Paciente, Emoção etc.) estão interligadas, apontando os atributos de cada parte e a natureza de suas ligações, de forma a desenvolver um banco de dados que atenda às necessidades da aplicação.
-
  - Telas de registro de reações emocionais: Desenvolver os protótipos iniciais das telas de registro de reações emocionais no Figma
 
  - Telas de detalhes do paciente: Desenvolver os protótipos iniciais da tela de dados do paciente de de listagem de seus registros feitos utilizando o Figma
