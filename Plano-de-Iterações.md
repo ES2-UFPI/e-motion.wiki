@@ -3,11 +3,12 @@
 | Data       | Versão | Descrição              | Ator          |
 |------------|--------|------------------------|---------------|
 | 16/05/2021 | 0.1    | Sprint 1: Planejamento | Samuel Santos |
+| 30/05/2021 | 0.2    | Sprint 1: Avaliação de Desempenho | Samuel Santos |
 
 
-### 1° Iteração
+## 1° Iteração
 
-#### Informações da Sprint
+### Informações da Sprint
 
 | Descrição       | Valor         |
 |-----------------|---------------|
@@ -33,4 +34,11 @@
 | REGISTRO DE REAÇÕES EMOCIONAIS                      | Eu como paciente gostaria de informar minha reação emocional no aplicativo e salva-las.                                                                                                                                                                                                        | 5            |    [#4](https://github.com/ES2-UFPI/e-motion/issues/4)    | Gisele      |
 | MODELAGEM DOS DADOS DA REAÇÃO EMOCIONAL             | Análisar o material da psicóloga e modelar os campos da reação emocional                                                                                                                                                                                                                       | 8            |        | Arthur      |
 
+### Avaliação do Desempenho
 
+| Membro         | Desempenho                                  | Avaliação |
+|----------------|---------------------------------------------|-----------|
+| Arthur Basílio | Executou com êxito as atividades propostas. | 1.0       |
+| Gisele Ribeiro | Executou com êxito as atividades propostas. | 1.0       |
+| Lucas Danillo  | Executou com êxito as atividades propostas. | 1.0       |
+| Samuel Santos  | Executou com êxito as atividades propostas. | 1.0       |
