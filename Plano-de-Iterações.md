@@ -47,13 +47,13 @@
 ### Sprint Review
 
 #### Planejado
- - Telas de registro de reações emocionais: Desenvolver os protótipos iniciais das telas de registro de reações emocionais no Figma
+ - Desenvolver os protótipos iniciais das telas de registro de reações emocionais no Figma
 
- - Telas de detalhes do paciente: Desenvolver os protótipos iniciais da tela de dados do paciente de de listagem de seus registros feitos utilizando o Figma
+ - Desenvolver os protótipos iniciais da tela de dados do paciente de de listagem de seus registros feitos utilizando o Figma
 
- - Telas de detalhes do profissional: Desenvolver o protótipo inicial da tela de perfil do profissional utilizando o Figma
+ - Desenvolver o protótipo inicial da tela de perfil do profissional utilizando o Figma
 
- - Telas de acompanhamento: Desenvolver o protótipo inicial das telas de listagem de pacientes de um profissional e de listagem de registros emocionais de cada paciente utilizando o Figma
+ - Desenvolver o protótipo inicial das telas de listagem de pacientes de um profissional e de listagem de registros emocionais de cada paciente utilizando o Figma
 
  - Registro de reações emocionais: Eu como paciente gostaria de informar minha reação emocional no aplicativo e salvá-las.
 
