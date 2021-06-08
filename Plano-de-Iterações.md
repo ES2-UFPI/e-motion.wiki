@@ -4,6 +4,7 @@
 |------------|--------|------------------------|---------------|
 | 16/05/2021 | 0.1    | Sprint 1: Planejamento | Samuel Santos |
 | 30/05/2021 | 0.2    | Sprint 1: Avaliação de Desempenho | Samuel Santos |
+| 07/06/2021 | 0.2    | Sprint 2: Planejamento  | Arthur Basilio |
 
 
 ## 1° Iteração
@@ -73,4 +74,31 @@
  - Atualizar o Backlog com os novos casos de uso que foram surgindo durante o desenvolvimento da Sprint.
  - Segmentar melhor as atividades a serem realizadas ao longo da Sprint.
  - Analisar melhor a distribuição de story points durante o planning poker. 
+
+
+## 2° Iteração
+
+### Informações da Sprint
+
+| Descrição       | Valor         |
+|-----------------|---------------|
+| Data de Início  | 14/06/2021    |
+| Data de Término | 21/06/2021    |
+| Total de Pontos | 223           |
+| Duração         | 14 dias       |
+| Líder           | Arthur Basilio|
+
+#### História Planejada do Sprint
+
+| ID BACKLOG | CASO DE USO                           | ATIVIDADE                                                                                                                 | ISSUES | STORY POINTS | RESPONSÁVEL | FINALIZADA |
+|------------|---------------------------------------|---------------------------------------------------------------------------------------------------------------------------|--------|--------------|-------------|------------|
+| 4          | REGISTRO DE REAÇÕES EMOCIONAIS        | Eu como paciente gostaria de informar minha reação emocional no aplicativo e salva-las.                                   |        | 53           | GISELE      | ☐ NÃO      |
+| 5          | MOSTRAR HISTÓRICO DE REGISTROS        | Eu como paciente gostaria de ver os registros que cadastrei                                                               |        | 17           | SAMUEL      | ☐ NÃO      |
+| 13         | LISTAR PACIENTES DO PROFISSIONAL      | Eu como profissional gostaria de visualizar os cliente associados ao meu usário no aplicativo.                            |        | 17           | ARTHUR      | ☐ NÃO      |
+| 12         | LISTAR REAÇÕES EMOCIONAIS DO PACIENTE | Eu como profissional gostaria de visualizar as reações emocionais de um cliente no aplicativo..                           |        | 35           | ARTHUR      | ☐ NÃO      |
+| 6          | EXCLUSÃO DE REGISTROS EMOCIONAIS      | Eu como paciente gostaria de poder excluir registros                                                                      |        | 12           | SAMUEL      | ☐ NÃO      |
+| 17         | PERFIL DE PACIENTE                    | Eu como paciente gostaria de visualizar as informações do meu perfil.                                                     |        | 24           | DANILLO     | ☐ NÃO      |
+| 18         | PERFIL DE  PROFISSIONAL               | Eu como profissional gostaria de visualizar as informações do meu perfil.                                                 |        | 38           | DANILLO     | ☐ NÃO      |
+| 9          | VINCULAR PROFISSIONAL                 | Eu como paciente gostaria de me vincular a um profissional cadastrado no sitema para que ele tenha cesso a meus registros |        | 6            | SAMUEL      | ☐ NÃO      |
+| 10         | VINCULAR PACIENTE                     | Eu como profissional gostaria de vincular um paciente                                                                     |        | 11           | SAMUEL      | ☐ NÃO      |
 
