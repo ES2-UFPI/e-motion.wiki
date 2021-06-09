@@ -85,7 +85,7 @@
 | Data de Término | 28/06/2021    |
 | Total de Pontos | 223           |
 | Duração         | 14 dias       |
-| Líder           | Arthur Basilio|
+| Líder           | Arthur Basílio|
 
 #### História Planejada do Sprint
 
