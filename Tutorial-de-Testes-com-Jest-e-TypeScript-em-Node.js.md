@@ -180,8 +180,9 @@ it('funciona com promessas', () => {
   expect.assertions(1);
   return user.getUserName(4).then(data => expect(data).toEqual('Mark'));
 });  
+```
 Agora vamos escrever um teste para a nossa funcionalidade async.
-
+```.ts
 // __mocks__/request.js
 const users = {
   4: {name: 'Mark'},
