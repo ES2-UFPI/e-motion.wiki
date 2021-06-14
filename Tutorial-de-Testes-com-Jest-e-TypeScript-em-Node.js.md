@@ -132,3 +132,73 @@ describe('Example of asynchronous testing', () => {
 });
 ```
 Vale destacar que embora sejam quatro tipos diferentes de testes, o resultado deles é o mesmo e você pode escolher o que for mais conveniente para seu caso. 
+
+Sendo um pouco mais especifico para testar um requisição de fato.
+
+Vamos implementar um módulo simples que busca dados de usuário de uma API e retorna o nome de usuário.
+
+```.ts
+// user.js
+import request from './request';
+
+export function getUserName(userID) {
+  return request('/users/' + userID).then(user => user.name);
+}
+
+```
+Na implementação acima, esperamos que o módulo request.js retorne uma promessa. Encadeiamos uma chamada para então para receber o nome do usuário
+
+Agora imagine uma implementação de request.js que vai para a rede e busca alguns dados do usuário:
+
+// request.js
+const http = require('http');
+
+export default function request(url) {
+  return new Promise(resolve => {
+    // Isto é um exemplo de uma requisição http, por exemplo para buscar
+    // dados de usuário de uma API.
+    // Este modulo está sendo simulado em __mocks__/request.js
+    http.get({path: url}, response => {
+      let data = '';
+      response.on('data', _data => (data += _data));
+      response.on('end', () => resolve(data));
+    });
+  });
+}
+
+```
+Como não queremos acessar a rede em nosso teste, criaremos uma simulação manual para nosso módulo request.js na pasta __mocks__ (a pasta diferencia maiúsculas de minúsculas, __MOCKS__ não funcionará). Pode ficar parecido com:
+
+```.ts
+// __tests__/user-test.js
+jest.mock('../request');
+
+import * as user from '../user';
+
+// A afirmação para uma promessa deve ser retornada.
+it('funciona com promessas', () => {
+  expect.assertions(1);
+  return user.getUserName(4).then(data => expect(data).toEqual('Mark'));
+});  
+Agora vamos escrever um teste para a nossa funcionalidade async.
+
+// __mocks__/request.js
+const users = {
+  4: {name: 'Mark'},
+  5: {name: 'Paul'},
+};
+
+export default function request(url) {
+  return new Promise((resolve, reject) => {
+    const userID = parseInt(url.substr('/users/'.length), 10);
+    process.nextTick(() =>
+      users[userID]
+        ? resolve(users[userID])
+        : reject({
+            error:
+it('funciona com promessas', () => {
+  expect.assertions(1);
+  return user.getUserName(4).then(data => expect(data).toEqual('Mark'));
+});
+```
+Nós chamamos jest.mock('../request') para informar Jest para usar nossa simulação manual. it espera que o valor de retorno seja uma promessa que vai ser resolvida. Você pode encadear quantas Promises quiser e ligar para esperar a qualquer momento, desde que devolva uma Promises no final.
