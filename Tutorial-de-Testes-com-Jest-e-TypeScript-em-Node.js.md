@@ -203,3 +203,20 @@ it('funciona com promessas', () => {
 });
 ```
 Nós chamamos jest.mock('../request') para informar Jest para usar nossa simulação manual. it espera que o valor de retorno seja uma promessa que vai ser resolvida. Você pode encadear quantas Promises quiser e ligar para esperar a qualquer momento, desde que devolva uma Promises no final.
+
+Utilizando a abordagem async/await apresentada mais acima
+
+```.ts
+// async/await pode ser usado.
+it('funciona com async/await', async () => {
+  expect.assertions(1);
+  const data = await user.getUserName(4);
+  expect(data).toEqual('Mark');
+});
+
+// async/await também pode ser usado com `.resolves`.
+it('funciona com async/await e resolves', async () => {
+  expect.assertions(1);
+  await expect(user.getUserName(5)).resolves.toEqual('Paul');
+});
+```
