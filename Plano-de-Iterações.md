@@ -104,23 +104,23 @@
 ### Sprint Review
 
 #### Planejado
- - Registro de reações emocionais: Desenvolver os protótipos iniciais das telas de registro de reações emocionais no Figma
+ - Registro de reações emocionais: Desenvolver funcionalidade que permita o paciente fazer o registro de suas reações emocionais.
 
- - Mostrar histórico de registros: Desenvolver tela de exibição (do ponto de vista do paciente) de registros feitos pelo paciente
+ - Mostrar histórico de registros: Desenvolver tela de exibição (do ponto de vista do paciente) de registros feitos pelo paciente.
 
- - Listar pacientes do profissional: Desenvolver tela de visualização de pacientes associados a um profissional
+ - Listar pacientes do profissional: Desenvolver tela de visualização de pacientes associados a um profissional.
 
- - Listar reações emocionais do paciente: Desenvolver tela de visualização (do ponto de vista do profissional) de reações emocionai de um paciente
+ - Listar reações emocionais do paciente: Desenvolver tela de visualização (do ponto de vista do profissional) de reações emocionai de um paciente.
 
- - Exclusão de registros emocionais: Desenvolver funcionalidade de exclusão de um registro emocional
+ - Exclusão de registros emocionais: Desenvolver funcionalidade de exclusão de um registro emocional.
 
- - Perfil de paciente: Desenvolver tela de perfil contendo informações do paciente
+ - Perfil de paciente: Desenvolver tela de perfil contendo informações do paciente.
 
- - Perfil de profissional: Desenvolver tela de perfil contendo informações do profissional
+ - Perfil de profissional: Desenvolver tela de perfil contendo informações do profissional.
 
- - Vincular profissional: Desenvolver funcionalidade de vincular um profissional cadastrado no aplicativo a um paciente, permitindo que o profissional tenha acesso aos registros emocionais do paciente
+ - Vincular profissional: Desenvolver funcionalidade de vincular um profissional cadastrado no aplicativo a um paciente, permitindo que o profissional tenha acesso aos registros emocionais do paciente.
 
- - Vincular paciente: Desenvolver funcionalidade de vincular um paciente a um profissional
+ - Vincular paciente: Desenvolver funcionalidade de vincular um paciente a um profissional.
 
 #### Implementado
- - Somente a atividade “registro de reações emocionais” não foi finalizada.
+ - Todas as atividades citadas na seção "Planejado" foram implementadas.
