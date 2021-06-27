@@ -101,3 +101,26 @@
 | 9          | VINCULAR PROFISSIONAL                 | Eu como paciente gostaria de me vincular a um profissional cadastrado no sistema para que ele tenha acesso a meus registros. |  [#64](https://github.com/ES2-UFPI/e-motion/issues/64)      | 6            | SAMUEL      |<ul><li>[x] Sim</li></ul>|
 | 10         | VINCULAR PACIENTE                     | Eu como profissional gostaria de vincular um paciente.                                                                     |  [#62](https://github.com/ES2-UFPI/e-motion/issues/62), [#63](https://github.com/ES2-UFPI/e-motion/issues/63)      | 11           | SAMUEL      |<ul><li>[x] Sim</li></ul>|
 
+### Sprint Review
+
+#### Planejado
+ - Registro de reações emocionais: Desenvolver os protótipos iniciais das telas de registro de reações emocionais no Figma
+
+ - Mostrar histórico de registros: Desenvolver tela de exibição (do ponto de vista do paciente) de registros feitos pelo paciente
+
+ - Listar pacientes do profissional: Desenvolver tela de visualização de pacientes associados a um profissional
+
+ - Listar reações emocionais do paciente: Desenvolver tela de visualização (do ponto de vista do profissional) de reações emocionai de um paciente
+
+ - Exclusão de registros emocionais: Desenvolver funcionalidade de exclusão de um registro emocional
+
+ - Perfil de paciente: Desenvolver tela de perfil contendo informações do paciente
+
+ - Perfil de profissional: Desenvolver tela de perfil contendo informações do profissional
+
+ - Vincular profissional: Desenvolver funcionalidade de vincular um profissional cadastrado no aplicativo a um paciente, permitindo que o profissional tenha acesso aos registros emocionais do paciente
+
+ - Vincular paciente: Desenvolver funcionalidade de vincular um paciente a um profissional
+
+#### Implementado
+ - Somente a atividade “registro de reações emocionais” não foi finalizada.
