@@ -113,12 +113,12 @@
 
 ### Testes Implementados
 
-| Membro         | Teste                                  | Issue |
-|----------------|---------------------------------------------|-----------|
-| Arthur Basílio | Testes para listagem de pacientes de um profissional | [#105](https://github.com/ES2-UFPI/e-motion/issues/105) |
-| Gisele Ribeiro | Testes para fluxo de registro de emoção | [#99](https://github.com/ES2-UFPI/e-motion/issues/99) |
-| Lucas Danillo  | Testes para a exibição de dados do usuário na tela de editar perfil | [#106](https://github.com/ES2-UFPI/e-motion/issues/106) |
-| Samuel Santos  |  |        |
+| Membro         | Teste                                                              | Issue                                                   |
+|----------------|--------------------------------------------------------------------|---------------------------------------------------------|
+| Arthur Basílio | Teste para listagem de pacientes de um profissional                | [#105](https://github.com/ES2-UFPI/e-motion/issues/105) |
+| Gisele Ribeiro | Teste para fluxo de registro de emoção                             | [#99](https://github.com/ES2-UFPI/e-motion/issues/99)   |
+| Lucas Danillo  | Teste para a exibição de dados do usuário na tela de editar perfil | [#106](https://github.com/ES2-UFPI/e-motion/issues/106) |
+| Samuel Santos  | Teste para a atualização de cliente                                | [#88](https://github.com/ES2-UFPI/e-motion/issues/88)   |
 
 ### Sprint Review
 
