@@ -125,3 +125,15 @@
 #### Implementado
  - Para os casos de uso "Vincular profissional" e "Vincular paciente", as telas e o backend foram implementados, porém, não foram integrados. 
  - Para os casos de uso "Perfil de paciente" e "Perfil de profissional", as telas e o backend foram implementados e integrados, porém, a imagem de perfil continua estática.
+
+### Sprint Retrospective 
+
+#### Problemas
+ -
+ -
+ -
+
+#### Ações
+ -
+ -
+ - 
