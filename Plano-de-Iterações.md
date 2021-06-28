@@ -5,7 +5,7 @@
 | 16/05/2021 | 0.1    | Sprint 1: Planejamento | Samuel Santos |
 | 30/05/2021 | 0.2    | Sprint 1: Avaliação de Desempenho | Samuel Santos |
 | 07/06/2021 | 0.3    | Sprint 2: Planejamento  | Arthur Basílio |
-| 28/06/2021 |     |   |  |
+| 28/06/2021 | 0.4    | Sprint 2: Avaliação de Desempenho  | Arthur Basílio |
 
 ## 1° Iteração
 
