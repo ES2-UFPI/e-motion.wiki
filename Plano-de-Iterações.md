@@ -106,10 +106,10 @@
 
 | Membro         | Desempenho                                  | Avaliação |
 |----------------|---------------------------------------------|-----------|
-| Arthur Basílio |  |        |
-| Gisele Ribeiro |  |        |
-| Lucas Danillo  |  |        |
-| Samuel Santos  |  |        |
+| Arthur Basílio | Executou com êxito as atividades propostas. | 1.0       |
+| Gisele Ribeiro | Executou com êxito as atividades propostas. | 1.0       |
+| Lucas Danillo  | Executou com êxito as atividades propostas. | 1.0       |
+| Samuel Santos  | Executou com êxito as atividades propostas. | 1.0       |
 
 ### Sprint Review
 
