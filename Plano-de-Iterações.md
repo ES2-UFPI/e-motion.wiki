@@ -102,15 +102,6 @@
 | 9          | VINCULAR PROFISSIONAL                 | Eu como paciente gostaria de me vincular a um profissional cadastrado no sistema para que ele tenha acesso a meus registros. |  [#64](https://github.com/ES2-UFPI/e-motion/issues/64)      | 6            | SAMUEL      |Não|
 | 10         | VINCULAR PACIENTE                     | Eu como profissional gostaria de vincular um paciente.                                                                     |  [#62](https://github.com/ES2-UFPI/e-motion/issues/62), [#63](https://github.com/ES2-UFPI/e-motion/issues/63)      | 11           | SAMUEL      |Não|
 
-### Avaliação do Desempenho
-
-| Membro         | Desempenho                                  | Avaliação |
-|----------------|---------------------------------------------|-----------|
-| Arthur Basílio | Executou com êxito as atividades propostas. | 1.0       |
-| Gisele Ribeiro | Executou com êxito as atividades propostas. | 1.0       |
-| Lucas Danillo  | Executou com êxito as atividades propostas. | 1.0       |
-| Samuel Santos  | Executou com êxito as atividades propostas. | 1.0       |
-
 ### Testes Implementados
 
 | Membro         | Teste                                                              | Issue                                                   |
@@ -119,6 +110,15 @@
 | Gisele Ribeiro | Teste para fluxo de registro de emoção                             | [#99](https://github.com/ES2-UFPI/e-motion/issues/99)   |
 | Lucas Danillo  | Teste para a exibição de dados do usuário na tela de editar perfil | [#106](https://github.com/ES2-UFPI/e-motion/issues/106) |
 | Samuel Santos  | Teste para a atualização de cliente                                | [#88](https://github.com/ES2-UFPI/e-motion/issues/88)   |
+
+### Avaliação do Desempenho
+
+| Membro         | Desempenho                                  | Avaliação |
+|----------------|---------------------------------------------|-----------|
+| Arthur Basílio | Executou com êxito as atividades propostas. | 1.0       |
+| Gisele Ribeiro | Executou com êxito as atividades propostas. | 1.0       |
+| Lucas Danillo  | Executou com êxito as atividades propostas. | 1.0       |
+| Samuel Santos  | Executou com êxito as atividades propostas. | 1.0       |
 
 ### Sprint Review
 
