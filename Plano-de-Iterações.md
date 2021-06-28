@@ -5,6 +5,7 @@
 | 16/05/2021 | 0.1    | Sprint 1: Planejamento | Samuel Santos |
 | 30/05/2021 | 0.2    | Sprint 1: Avaliação de Desempenho | Samuel Santos |
 | 07/06/2021 | 0.3    | Sprint 2: Planejamento  | Arthur Basílio |
+| 28/06/2021 |     |   |  |
 
 ## 1° Iteração
 
@@ -100,6 +101,15 @@
 | 18         | PERFIL DE  PROFISSIONAL               | Eu como profissional gostaria de visualizar as informações do meu perfil.                                                 |  [#37](https://github.com/ES2-UFPI/e-motion/issues/37), [#41](https://github.com/ES2-UFPI/e-motion/issues/41), [#42](https://github.com/ES2-UFPI/e-motion/issues/42), [#43](https://github.com/ES2-UFPI/e-motion/issues/43), [#44](https://github.com/ES2-UFPI/e-motion/issues/44), [#45](https://github.com/ES2-UFPI/e-motion/issues/45), [#49](https://github.com/ES2-UFPI/e-motion/issues/49), [#51](https://github.com/ES2-UFPI/e-motion/issues/51), [#106](https://github.com/ES2-UFPI/e-motion/issues/106)      | 38           | DANILLO     |Não|
 | 9          | VINCULAR PROFISSIONAL                 | Eu como paciente gostaria de me vincular a um profissional cadastrado no sistema para que ele tenha acesso a meus registros. |  [#64](https://github.com/ES2-UFPI/e-motion/issues/64)      | 6            | SAMUEL      |<ul><li>[x] Sim</li></ul>|
 | 10         | VINCULAR PACIENTE                     | Eu como profissional gostaria de vincular um paciente.                                                                     |  [#62](https://github.com/ES2-UFPI/e-motion/issues/62), [#63](https://github.com/ES2-UFPI/e-motion/issues/63)      | 11           | SAMUEL      |<ul><li>[x] Sim</li></ul>|
+
+### Avaliação do Desempenho
+
+| Membro         | Desempenho                                  | Avaliação |
+|----------------|---------------------------------------------|-----------|
+| Arthur Basílio |  |        |
+| Gisele Ribeiro |  |        |
+| Lucas Danillo  |  |        |
+| Samuel Santos  |  |        |
 
 ### Sprint Review
 
