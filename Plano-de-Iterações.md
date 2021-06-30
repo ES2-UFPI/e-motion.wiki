@@ -148,11 +148,11 @@
 ### Sprint Retrospective 
 
 #### Problemas
- -
- -
- -
+ - Para cada caso de uso havia somente uma atividade genérica. O ideal seria dividir em mais atividades.
+ - Divisão irregular dos story points entre os integrantes.
+ - Algumas issues foram definidas durante o desenvolvimento da sprint, o que pode trazer problemas de planejamento no futuro.
 
 #### Ações
- -
- -
- - 
+ - Quebra dos casos de uso em mais de uma atividade.
+ - Divisão mais igualitária dos story points e issues entre os integrantes. 
+ - Aumentar a intensidade da comunicação via slack.
