@@ -174,7 +174,7 @@
 | ID BACKLOG | CASO DE USO                           | TAREFA                                                                                                                 | ISSUES | STORY POINTS | RESPONSÁVEL | FINALIZADA |
 |------------|---------------------------------------|---------------------------------------------------------------------------------------------------------------------------|--------|--------------|-------------|------------|
 | 4          | MOSTRAR HISTÓRICO DE REGISTROS        | Correção de bug no progresso dos registros.   |       | 1           | SAMUEL      |Não|
-| 4          | MOSTRAR HISTÓRICO DE REGISTROS        | É necessário que o paciente posso navegar entre as  três etapas do fluxo de registro para vizualizar as  informações cadastradas por ele.   |    | 2           | DANILLO      |Não|
+| 4          | MOSTRAR HISTÓRICO DE REGISTROS        | É necessário que o paciente posso navegar entre as  três etapas do fluxo de registro para vizualizar as  informações cadastradas por ele.   |    | 1           | SAMUEL      |Não|
 | 17          | PERFIL DE PACIENTE        | É necessário que o perfil exiba o avatar escolhido pelo paciente no momento do cadastro                                   |  | 2           | DANILLO      |Não|
 | 18          | PERFIL DE  PROFISSIONAL        | É necessário que o perfil exiba o avatar escolhido pelo profissional no momento do cadastro.                                                               |  | 1           | DANILLO      |Não|
 | 10         | VINCULAR PACIENTE A UM PROFISSIONAL      | Eu como profissional gostaria de vincular um paciente cadastrado no sitema à minha conta para monitorar seus registros. |    | 1           | SAMUEL      |Não|
