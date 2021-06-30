@@ -156,3 +156,36 @@
  - Quebra dos casos de uso em mais de uma atividade.
  - Divisão mais igualitária dos story points e issues entre os integrantes. 
  - Aumentar a intensidade da comunicação via slack.
+
+## 3° Iteração
+
+### Informações da Sprint
+
+| Descrição       | Valor         |
+|-----------------|---------------|
+| Data de Início  | 05/07/2021    |
+| Data de Término | 19/07/2021    |
+| Total de Pontos | 48            |
+| Duração         | 14 dias       |
+| Líder           | Gisele Ribeiro|
+
+#### História Planejada do Sprint
+
+| ID BACKLOG | CASO DE USO                           | TAREFA                                                                                                                 | ISSUES | STORY POINTS | RESPONSÁVEL | FINALIZADA |
+|------------|---------------------------------------|---------------------------------------------------------------------------------------------------------------------------|--------|--------------|-------------|------------|
+| 4          | MOSTRAR HISTÓRICO DE REGISTROS        | Correção de bug no progresso dos registros.   |       | 1           | SAMUEL      |Não|
+| 4          | MOSTRAR HISTÓRICO DE REGISTROS        | É necessário que o paciente posso navegar entre as  três etapas do fluxo de registro para vizualizar as  informações cadastradas por ele.   |    | 2           | DANILLO      |Não|
+| 17          | PERFIL DE PACIENTE        | É necessário que o perfil exiba o avatar escolhido pelo paciente no momento do cadastro                                   |  | 2           | DANILLO      |Não|
+| 18          | PERFIL DE  PROFISSIONAL        | É necessário que o perfil exiba o avatar escolhido pelo profissional no momento do cadastro.                                                               |  | 1           | DANILLO      |Não|
+| 10         | VINCULAR PACIENTE A UM PROFISSIONAL      | Eu como profissional gostaria de vincular um paciente cadastrado no sitema à minha conta para monitorar seus registros. |    | 1           | SAMUEL      |Não|
+| 19         | DESVINCULAR PACIENTE DO PROFISSIONAL | Eu como profissional gostaria de desvincular um paciente que está vInculado a minha conta |     | 6           | DANILLO      |Não|
+| 20          | AUTENTICAÇÃO DO USUÁRIO (PACIENTE E PROFISSIONAL)      | Eu como usuário gostaria de me autenticar no app para ter acesso a minha conta com um email e uma senha |   | 9           | GISELE      |Não|
+| 20          | AUTENTICAÇÃO DO USUÁRIO (PACIENTE E PROFISSIONAL)      | É necessário que o app permita o armazenamento local dos dados do usuário logado (token de acesso, nome...). |     | 3           | ARTHUR      |Não|
+| 3         | CADASTRO DE PACIENTES               | Eu como paciente gostaria de inserir meus dados pessoais no aplicativo e salva-los.                                                 |  | 3           | SAMUEL     |Não|
+| 3         | CADASTRO DE PACIENTES                    | Eu como paciente gostaria de inserir meus dados pessoais no aplicativo e salva-los. |       | 5           | ARTHUR     |Não|
+| 3         | CADASTRO DE PACIENTES               | É necessário que o paciente possa se vincular a um profissional no momento do cadastro                                                 |   | 3           | GISELE     |Não|
+| 2          | CADASTRO DE PROFISSIONAIS                 | Eu como profissional gostaria de inserir meus dados pessoais no aplicativo e salva-los. |    | 2            | DANILLO      |Não|
+| 8          | ATUALIZAÇÃO DOS DADOS DO PROFISSIONAL                 | Eu como profissional gostaria de atualizar as minhas  informações pessoais no aplicativo e salvar essas alterações. |     | 1            | DANILLO      |Não|
+| 11         |  ATUALIZAÇÃO DOS DADOS DO PACIENTE                     | Eu como paciente gostaria de atualizar as minhas  informações pessoais no aplicativo e salvar essas alterações.     |  | 3           | ARTHUR      |Não|
+| 11          |  ATUALIZAÇÃO DOS DADOS DO PACIENTE                 | É necessário que as novas informações sejam substituídas pelas anteriores no sistema de armazenamento local. |    | 2            | ARTHUR      |Não|
+| 15          | CONSTRUÇÃO DE GRÁFICOS NO APLICATIVO                 | Implementar e exibir gráficos estatísticos sobre os registros emocionais dos pacientes. |     | 5            | SAMUEL      |Não|
