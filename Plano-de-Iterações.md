@@ -173,19 +173,69 @@
 
 | ID BACKLOG | CASO DE USO                           | TAREFA                                                                                                                 | ISSUES | STORY POINTS | RESPONSÁVEL | FINALIZADA |
 |------------|---------------------------------------|---------------------------------------------------------------------------------------------------------------------------|--------|--------------|-------------|------------|
-| 4          | MOSTRAR HISTÓRICO DE REGISTROS        | Correção de bug no progresso dos registros.   |       | 1           | SAMUEL      |Não|
-| 4          | MOSTRAR HISTÓRICO DE REGISTROS        | É necessário que o paciente posso navegar entre as  três etapas do fluxo de registro para vizualizar as  informações cadastradas por ele.   |    | 1           | SAMUEL      |Não|
-| 17          | PERFIL DE PACIENTE        | É necessário que o perfil exiba o avatar escolhido pelo paciente no momento do cadastro                                   |  | 2           | DANILLO      |Não|
-| 18          | PERFIL DE  PROFISSIONAL        | É necessário que o perfil exiba o avatar escolhido pelo profissional no momento do cadastro.                                                               |  | 1           | DANILLO      |Não|
-| 10         | VINCULAR PACIENTE A UM PROFISSIONAL      | Eu como profissional gostaria de vincular um paciente cadastrado no sitema à minha conta para monitorar seus registros. |    | 1           | SAMUEL      |Não|
-| 19         | DESVINCULAR PACIENTE DO PROFISSIONAL | Eu como profissional gostaria de desvincular um paciente que está vInculado a minha conta |     | 6           | DANILLO      |Não|
-| 20          | AUTENTICAÇÃO DO USUÁRIO (PACIENTE E PROFISSIONAL)      | Eu como usuário gostaria de me autenticar no app para ter acesso a minha conta com um email e uma senha |   | 9           | GISELE      |Não|
-| 20          | AUTENTICAÇÃO DO USUÁRIO (PACIENTE E PROFISSIONAL)      | É necessário que o app permita o armazenamento local dos dados do usuário logado (token de acesso, nome...). |     | 3           | ARTHUR      |Não|
-| 3         | CADASTRO DE PACIENTES               | Eu como paciente gostaria de inserir meus dados pessoais no aplicativo e salva-los.                                                 |  | 3           | SAMUEL     |Não|
-| 3         | CADASTRO DE PACIENTES                    | Eu como paciente gostaria de inserir meus dados pessoais no aplicativo e salva-los. |       | 5           | ARTHUR     |Não|
-| 3         | CADASTRO DE PACIENTES               | É necessário que o paciente possa se vincular a um profissional no momento do cadastro                                                 |   | 3           | GISELE     |Não|
-| 2          | CADASTRO DE PROFISSIONAIS                 | Eu como profissional gostaria de inserir meus dados pessoais no aplicativo e salva-los. |    | 2            | DANILLO      |Não|
-| 8          | ATUALIZAÇÃO DOS DADOS DO PROFISSIONAL                 | Eu como profissional gostaria de atualizar as minhas  informações pessoais no aplicativo e salvar essas alterações. |     | 1            | DANILLO      |Não|
-| 11         |  ATUALIZAÇÃO DOS DADOS DO PACIENTE                     | Eu como paciente gostaria de atualizar as minhas  informações pessoais no aplicativo e salvar essas alterações.     |  | 3           | ARTHUR      |Não|
-| 11          |  ATUALIZAÇÃO DOS DADOS DO PACIENTE                 | É necessário que as novas informações sejam substituídas pelas anteriores no sistema de armazenamento local. |    | 2            | ARTHUR      |Não|
-| 15          | CONSTRUÇÃO DE GRÁFICOS NO APLICATIVO                 | Implementar e exibir gráficos estatísticos sobre os registros emocionais dos pacientes. |     | 5            | SAMUEL      |Não|
+| 4          | MOSTRAR HISTÓRICO DE REGISTROS        | Correção de bug no progresso dos registros.   |       | 1           | SAMUEL      |<ul><li>[x] Sim</li></ul>|
+| 4          | MOSTRAR HISTÓRICO DE REGISTROS        | É necessário que o paciente posso navegar entre as  três etapas do fluxo de registro para visualizar as  informações cadastradas por ele.   |    | 1           | SAMUEL      |<ul><li>[x] Sim</li></ul>|
+| 17          | PERFIL DE PACIENTE        | É necessário que o perfil exiba o avatar escolhido pelo paciente no momento do cadastro                                   |  | 2           | DANILLO      |<ul><li>[x] Sim</li></ul>|
+| 18          | PERFIL DE  PROFISSIONAL        | É necessário que o perfil exiba o avatar escolhido pelo profissional no momento do cadastro.                                                               |  | 1           | DANILLO      |<ul><li>[x] Sim</li></ul>|
+| 10         | VINCULAR PACIENTE A UM PROFISSIONAL      | Eu como profissional gostaria de vincular um paciente cadastrado no sitema à minha conta para monitorar seus registros. |    | 1           | SAMUEL      |<ul><li>[x] Sim</li></ul>|
+| 19         | DESVINCULAR PACIENTE DO PROFISSIONAL | Eu como profissional gostaria de desvincular um paciente que está vInculado a minha conta |     | 6           | DANILLO      |<ul><li>[x] Sim</li></ul>|
+| 20          | AUTENTICAÇÃO DO USUÁRIO (PACIENTE E PROFISSIONAL)      | Eu como usuário gostaria de me autenticar no app para ter acesso a minha conta com um email e uma senha |   | 9           | GISELE      |<ul><li>[x] Sim</li></ul>|
+| 20          | AUTENTICAÇÃO DO USUÁRIO (PACIENTE E PROFISSIONAL)      | É necessário que o app permita o armazenamento local dos dados do usuário logado (token de acesso, nome...). |     | 3           | ARTHUR      |<ul><li>[x] Sim</li></ul>|
+| 3         | CADASTRO DE PACIENTES               | Eu como paciente gostaria de inserir meus dados pessoais no aplicativo e salva-los.                                                 |  | 3           | SAMUEL     |<ul><li>[x] Sim</li></ul>|
+| 3         | CADASTRO DE PACIENTES                    | É necessário que o usuário escolha um apelido e um avatar no momento de seu registro. |       | 5           | ARTHUR     |<ul><li>[x] Sim</li></ul>|
+| 3         | CADASTRO DE PACIENTES               | É necessário que o paciente possa se vincular a um profissional no momento do cadastro                                                 |   | 3           | GISELE     |<ul><li>[x] Sim</li></ul>|
+| 2          | CADASTRO DE PROFISSIONAIS                 | Eu como profissional gostaria de inserir meus dados pessoais no aplicativo e salva-los. |    | 2            | DANILLO      |<ul><li>[x] Sim</li></ul>|
+| 8          | ATUALIZAÇÃO DOS DADOS DO PROFISSIONAL                 | Eu como profissional gostaria de atualizar as minhas  informações pessoais no aplicativo e salvar essas alterações. |     | 1            | DANILLO      |<ul><li>[x] Sim</li></ul>|
+| 11         |  ATUALIZAÇÃO DOS DADOS DO PACIENTE                     | Eu como paciente gostaria de atualizar as minhas  informações pessoais no aplicativo e salvar essas alterações.     |  | 3           | ARTHUR      |<ul><li>[x] Sim</li></ul>|
+| 11          |  ATUALIZAÇÃO DOS DADOS DO PACIENTE                 | É necessário que as informações antigas sejam substituídas pelas novas no sistema de armazenamento local. |    | 2            | ARTHUR      |<ul><li>[x] Sim</li></ul>|
+| 15          | CONSTRUÇÃO DE GRÁFICOS NO APLICATIVO                 | Implementar e exibir gráficos estatísticos sobre os registros emocionais dos pacientes. |     | 5            | SAMUEL      |<ul><li>[x] Sim</li></ul>|
+
+### Avaliação do Desempenho
+
+| Membro         | Desempenho                                  | Avaliação |
+|----------------|---------------------------------------------|-----------|
+| Arthur Basílio | Executou com êxito as atividades propostas. | 1.0       |
+| Gisele Ribeiro | Executou com êxito as atividades propostas. | 1.0       |
+| Lucas Danillo  | Executou com êxito as atividades propostas. | 1.0       |
+| Samuel Santos  | Executou com êxito as atividades propostas. | 1.0       |
+
+### Sprint Review
+
+#### Planejado
+
+ - MOSTRAR HISTÓRICO DE REGISTROS: Correção de bug no progresso dos registros. Possibilidade de o paciente navegar entre as três etapas do fluxo de registro para visualizar as informações cadastradas por ele.
+
+ - PERFIL DE PACIENTE: O perfil deve exibir o avatar escolhido pelo paciente no momento do cadastro.
+
+ - PERFIL DE  PROFISSIONAL: O perfil deve exibir o avatar escolhido pelo profissional no momento do cadastro.
+
+ - VINCULAR PACIENTE A UM PROFISSIONAL: possibilidade de o profissional vincular um paciente cadastrado no sistema à sua conta para monitorar seus registros.
+
+ - DESVINCULAR PACIENTE DO PROFISSIONAL: possibilidade de o profissional desvincular um paciente que está vinculado à sua conta.
+
+ - AUTENTICAÇÃO DO USUÁRIO (PACIENTE E PROFISSIONAL): possibilidade de o usuário se autenticar no app para ter acesso à sua conta com um e-mail e uma senha. O app deve permitir o armazenamento local dos dados do usuário logado (token de acesso, nome...).
+
+ - CADASTRO DE PACIENTES: possibilidade de o paciente inserir seus dados pessoais no aplicativo e salvá-los. O usuário pode escolher um apelido e um avatar no momento de seu registro. O paciente pode se vincular a um profissional no momento do cadastro.
+
+ - CADASTRO DE PROFISSIONAIS: possibilidade de o profissional inserir seus dados pessoais no aplicativo e salvá-los.
+
+ - ATUALIZAÇÃO DOS DADOS DO PROFISSIONAL: possibilidade de o profissional atualizar as suas informações pessoais no aplicativo e salvar essas alterações.
+
+ - ATUALIZAÇÃO DOS DADOS DO PACIENTE: possibilidade de o paciente atualizar suas minhas informações pessoais no aplicativo e salvar essas alterações. As informações antigas devem ser substituídas pelas novas no sistema de armazenamento local.
+
+ - CONSTRUÇÃO DE GRÁFICOS NO APLICATIVO: implementação e exibição de gráficos estatísticos sobre os registros emocionais dos pacientes.
+
+#### Implementado
+ - Todas as atividades previstas para esta Sprint foram implementadas.
+
+### Sprint Retrospective 
+
+#### Problemas
+ - Dificuldade de implementação das atividades de forma constante ao longo da Sprint, em decorrência da sobrecarga em outras disciplinas.
+ - 
+ - 
+
+#### Ações
+ - 
+ - 
+ - 
