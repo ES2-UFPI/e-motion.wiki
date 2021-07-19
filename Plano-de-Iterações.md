@@ -228,7 +228,7 @@
 #### Implementado
  - Todas as atividades previstas para esta Sprint foram implementadas.
 
-### Sprint Retrospective 
+### Sprint Retrospective  
 
 #### Problemas
  - Dificuldade de implementação das atividades de forma constante ao longo da Sprint, em decorrência da sobrecarga em outras disciplinas.
