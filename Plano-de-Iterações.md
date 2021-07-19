@@ -234,6 +234,4 @@
  - Dificuldade de implementação das atividades de forma constante ao longo da Sprint, em decorrência da sobrecarga em outras disciplinas.
 
 #### Ações
- - 
- - 
- - 
+ - Participação de todos os desenvolvedores em vídeo conferências na reta final da Sprint, com o objetivo de realizar as atividades em grupo, de forma a acelerar o processo de desenvolvimento da aplicação.
